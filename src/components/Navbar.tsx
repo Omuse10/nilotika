@@ -81,11 +81,9 @@ export default function Navbar() {
           <div className="flex items-center justify-center">
             <Link to="/" className="shrink-0">
               <img
-                src="/nilotika_logo.jpg"
+                src="/nilotika_logo_transparent.png"
                 alt="NILOTIKA"
-                className={`h-7 lg:h-9 w-auto object-contain transition-[opacity,filter,transform] duration-500 ${
-                  scrolled ? 'opacity-100 mix-blend-normal' : 'opacity-95 mix-blend-screen'
-                }`}
+                className="h-8 lg:h-10 w-auto object-contain"
               />
             </Link>
           </div>
@@ -135,9 +133,9 @@ export default function Navbar() {
         <div className="relative h-full flex flex-col">
           <div className="flex items-center justify-between px-6 h-16 border-b border-cream-200/5">
             <img
-              src="/nilotika_logo.jpg"
+              src="/nilotika_logo_transparent.png"
               alt="NILOTIKA"
-              className="h-7 w-auto mix-blend-normal"
+              className="h-8 w-auto mix-blend-normal"
             />
             <button
               onClick={() => setMobileOpen(false)}
